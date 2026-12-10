@@ -1,0 +1,10 @@
+# Install the CUDA builds of torch and torchvision using the README command.
+numpy==1.26.4
+pandas==3.0.6
+matplotlib==3.11.2
+pillow==12.3.0
+imagecorruptions==1.1.2
+scikit-image==0.26.0
+scipy==1.17.1
+opencv-python==4.11.0.86
+ipykernel==7.3.0
